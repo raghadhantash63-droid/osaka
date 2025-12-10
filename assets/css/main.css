@@ -1,0 +1,38 @@
+:root{
+    --primarycolor:#ff206e;
+}
+.navbar .nav-link{
+    color: #fff;
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    color: var(--primarycolor);
+}
+.hero{
+    background-image: url('./../img/men.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.hero h1{
+    font-size: 48px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+.primary-color{
+    color: var(--primarycolor);
+}
+.social .icon{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #424242;
+    transition: .8s;
+}
+.social .icon .i{
+    font-size: 10px;
+
+}
+.social .icon:hover{
+    border: solid #fff;
+}
